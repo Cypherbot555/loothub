@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  --accent-shop: #ff3b30;
+  --accent-about: #1fb6ff;
+  --accent-cart: #00d084;
+}
+body { @apply bg-black text-white; }
+@layer components {
+  .sticky-sidebar { position: sticky; top: 0; }
+}
